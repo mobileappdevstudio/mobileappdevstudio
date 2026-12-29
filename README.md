@@ -11,9 +11,6 @@ We're a small team that designs and builds mobile apps and websites for business
 - [Website design samples](https://github.com/mobileappdevstudio/website-design-samples): six small business websites, two of them working demos
 - [Mobile app design samples](https://github.com/mobileappdevstudio/mobile-app-design-samples): eight app screens, with notes on what sits behind each one
 
-### Free code
-
-[Cloudflare form to Google Sheets](https://github.com/mobileappdevstudio/cloudflare-form-to-google-sheets): a contact form for static websites with no server to run
 
 ### Follow us
 
